@@ -151,8 +151,11 @@ bot-puskesmas/
 **Prasyarat:** Node.js v17+, Nomor WhatsApp khusus bot
 
 ```bash
+# 1. Clone project
+git clone https://github.com/pawscat/puskesmas-ceper-bot
+
 # 1. Masuk ke folder project
-cd "d:\0 AI\bot-puskesmas"
+cd puskesmas-ceper-bot
 
 # 2. Install dependencies
 npm install
